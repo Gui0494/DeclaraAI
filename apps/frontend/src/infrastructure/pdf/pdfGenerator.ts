@@ -1,6 +1,6 @@
 import { jsPDF } from 'jspdf'
 import 'jspdf-autotable'
-import type { DeclarationState, FinalResult } from 'fiscal-core'
+import type { DeclarationState, PipelineResult } from 'fiscal-core'
 import { generateCoverPage } from './coverPage'
 import { generateExecutiveSummary } from './executiveSummary'
 import { TokenManager } from '../auth/tokenManager'
@@ -8,12 +8,12 @@ import { TokenManager } from '../auth/tokenManager'
 export interface PDFContext {
     doc: jsPDF
     state: DeclarationState
-    result: FinalResult
+    result: PipelineResult
     watermark: boolean
 }
 
 export const PDFGenerator = {
-    async generateDeclarationAsync(state: DeclarationState, result: FinalResult): Promise<Blob> {
+    async generateDeclarationAsync(state: DeclarationState, result: PipelineResult): Promise<Blob> {
         const doc = new jsPDF({
             orientation: 'portrait',
             unit: 'mm',
@@ -37,7 +37,7 @@ export const PDFGenerator = {
         doc.addPage()
         await generateExecutiveSummary(ctx)
 
-        // ... additional pages mocked for brevity 
+        // ... additional pages mocked for brevity
         doc.addPage()
         doc.setFontSize(16)
         doc.text("Página 3 - Resumo de Tolerância a Risco (Mock)", 20, 30)

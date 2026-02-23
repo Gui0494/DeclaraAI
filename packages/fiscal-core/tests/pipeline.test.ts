@@ -127,9 +127,11 @@ describe('Motor Fiscal — Caso Base João da Silva 2024 (V4)', () => {
         expect(result.amount.toFixed(2)).toBe('1657.19')
     })
 
-    it('STEP 8: modelo simplificado = R$7.739,02', () => {
+    it('STEP 8: modelo simplificado = R$7.751,58', () => {
         const tax = step8_calculateSimplifiedModel(new Decimal('84000.00'), rules)
-        expect(tax.toFixed(2)).toBe('7739.02')
+        // 84000 * 0.20 = 16800, capped at 16754.34 → base = 67245.66
+        // 67245.66 * 0.275 - 10740.98 = 7751.58
+        expect(tax.toFixed(2)).toBe('7751.58')
     })
 
     it('STEP 9: modelo completo é mais vantajoso', () => {
@@ -257,12 +259,35 @@ describe('Edge Cases', () => {
         expect(base.toFixed(2)).toBe('0.00')
     })
 
-    it('modelo simplificado com desconto máximo R$17.640', () => {
-        // Income = R$200.000 → 20% = R$40.000 → cap at R$17.640
+    it('modelo simplificado com desconto máximo R$16.754,34', () => {
+        // Income = R$200.000 → 20% = R$40.000 → cap at R$16.754,34
         const tax = step8_calculateSimplifiedModel(new Decimal('200000'), rules)
-        // Base = 200000 - 17640 = 182360
-        // 182360 × 0.275 - 10740.98 = 50149 - 10740.98 = 39408.02
-        expect(tax.toFixed(2)).toBe('39408.02')
+        // Base = 200000 - 16754.34 = 183245.66
+        // 183245.66 × 0.275 - 10740.98 = 50392.5565 - 10740.98 = 39651.58
+        expect(tax.toFixed(2)).toBe('39651.58')
+    })
+
+    it('STEP 1: isenção aposentadoria aplicada para isOver65', () => {
+        const state = createJoaoFixture()
+        state.taxpayer.isOver65 = true
+        const gross = step1_aggregateGrossIncome(state, rules)
+        // Annual exemption = 1903.98 * 12 = 22847.76
+        // Gross = 84000 - 22847.76 = 61152.24
+        expect(gross.toFixed(2)).toBe('61152.24')
+    })
+
+    it('STEP 1: isenção aposentadoria não gera renda negativa', () => {
+        const state = createJoaoFixture()
+        state.taxpayer.isOver65 = true
+        state.incomePJ = [{
+            cnpj: '12345678000199', companyName: 'Empresa X',
+            taxableIncome: new Decimal('10000.00'),
+            withheldTax: ZERO, thirteenthSalary: ZERO,
+            withheldTaxOnThirteenth: ZERO, inssContribution: ZERO,
+        }]
+        const gross = step1_aggregateGrossIncome(state, rules)
+        // Annual exemption = 22847.76 > 10000, so gross = 0
+        expect(gross.toFixed(2)).toBe('0.00')
     })
 
     it('step5: créditos de doação limitados', () => {

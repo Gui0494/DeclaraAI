@@ -16,7 +16,8 @@ export class AuthService {
 
         const response = await fetch(`${API_URL}${endpoint}`, {
             ...options,
-            headers
+            headers,
+            credentials: 'include',
         })
 
         if (!response.ok) {
@@ -26,7 +27,7 @@ export class AuthService {
                 if (refreshed) {
                     // Retry once with new token
                     const newHeaders = { ...headers, Authorization: `Bearer ${TokenManager.getToken()}` }
-                    return fetch(`${API_URL}${endpoint}`, { ...options, headers: newHeaders })
+                    return fetch(`${API_URL}${endpoint}`, { ...options, headers: newHeaders, credentials: 'include' })
                 } else {
                     window.dispatchEvent(new Event('session-expired'))
                     throw new Error('Session expired')
@@ -44,7 +45,7 @@ export class AuthService {
         try {
             const response = await fetch(`${API_URL}/auth/refresh`, {
                 method: 'POST',
-                // Cookies are sent automatically if credentials include
+                credentials: 'include',
             })
             if (!response.ok) return false
             const data = await response.json()

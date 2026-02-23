@@ -56,7 +56,7 @@ export const TAX_RULES_2024 = {
     DEPENDENT_DEDUCTION: new Decimal('2275.08'),   // por dependente/ano
     DEPENDENT_DEDUCTION_MONTHLY: new Decimal('189.59'),    // por dependente/mês
     EDUCATION_LIMIT: new Decimal('3561.50'),   // por pessoa/ano
-    SIMPLIFIED_DISCOUNT_MAX: new Decimal('17640.00'),  // teto desconto simplificado
+    SIMPLIFIED_DISCOUNT_MAX: new Decimal('16754.34'),  // teto desconto simplificado (RFB exercício 2025, ano-calendário 2024)
     SIMPLIFIED_DISCOUNT_RATE: new Decimal('0.20'),      // 20%
     PGBL_LIMIT_RATE: new Decimal('0.12'),      // 12% renda bruta
 

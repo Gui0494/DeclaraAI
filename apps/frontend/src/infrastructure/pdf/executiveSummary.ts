@@ -1,3 +1,5 @@
+import { Decimal } from 'decimal.js'
+import { TAX_RULES_2024 } from 'fiscal-core'
 import { PDFContext } from './pdfGenerator'
 
 export async function generateExecutiveSummary({ doc, state, result }: PDFContext) {
@@ -18,6 +20,13 @@ export async function generateExecutiveSummary({ doc, state, result }: PDFContex
     const cmptType = cmpt.type === 'REFUND' ? 'A RESTITUIR' : 'A PAGAR'
     const smplType = smpl.type === 'REFUND' ? 'A RESTITUIR' : 'A PAGAR'
 
+    // Compute simplified model values
+    const simplifiedDiscount = Decimal.min(
+        result.grossIncome.times(TAX_RULES_2024.SIMPLIFIED_DISCOUNT_RATE),
+        TAX_RULES_2024.SIMPLIFIED_DISCOUNT_MAX
+    )
+    const simplifiedTaxBase = Decimal.max(new Decimal('0'), result.grossIncome.minus(simplifiedDiscount))
+
     // We are using `any` since `autotable` doesn't strictly type its plugin extension on `jsPDF` instance
     const docWithAutoTable = doc as any
 
@@ -27,20 +36,20 @@ export async function generateExecutiveSummary({ doc, state, result }: PDFContex
         body: [
             [
                 'Completo',
-                f(result.steps.step1_gross),
-                f(result.steps.step2_deductions),
-                f(result.steps.step3_taxBase),
-                f(cmpt.grossTax || 0),
-                f(result.steps.step6_withheld),
+                f(result.grossIncome),
+                f(result.totalDeductions),
+                f(result.taxBase),
+                f(result.grossTaxComplete),
+                f(result.withheldTax),
                 `${cmptType}: ${f(cmpt.amount)}`
             ],
             [
                 'Simplificado',
-                f(result.steps.step1_gross),
-                f(result.steps.step8_simplifiedDiscount),
-                f(result.steps.step3_taxBase),
-                f(smpl.grossTax || 0),
-                f(result.steps.step6_withheld),
+                f(result.grossIncome),
+                f(simplifiedDiscount),
+                f(simplifiedTaxBase),
+                f(result.grossTaxSimplified),
+                f(result.withheldTax),
                 `${smplType}: ${f(smpl.amount)}`
             ]
         ],
@@ -58,7 +67,7 @@ export async function generateExecutiveSummary({ doc, state, result }: PDFContex
     doc.setFontSize(11)
     doc.setFont("helvetica", "normal")
 
-    if (result.optimalModel === 'SIMPLIFIED') {
+    if (result.optimalModel === 'simplified') {
         doc.text("O modelo SIMPLIFICADO é mais vantajoso, pois garante a maior restituição ou o menor imposto.", 20, finalY + 10)
     } else {
         doc.text("O modelo COMPLETO (Por Deduções Legais) é mais vantajoso, maximizando seus ganhos.", 20, finalY + 10)

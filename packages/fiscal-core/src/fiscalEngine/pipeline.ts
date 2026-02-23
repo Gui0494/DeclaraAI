@@ -14,7 +14,7 @@ import { MONTHS } from '../types/fiscal.types.js'
 // 13º salary EXCLUDED (exclusive source taxation)
 // ─────────────────────────────────────────────────────────────
 export function step1_aggregateGrossIncome(
-    state: DeclarationState, _rules: TaxRules
+    state: DeclarationState, rules: TaxRules
 ): Decimal {
     // PJ income — WITHOUT thirteenthSalary
     const pjIncome = state.incomePJ.reduce(
@@ -47,7 +47,17 @@ export function step1_aggregateGrossIncome(
     // Foreign income
     const foreignIncome = state.foreignIncome?.financialApplications ?? ZERO
 
-    return pjIncome.plus(pfIncome).plus(dependentIncome).plus(variableIncome).plus(foreignIncome)
+    let gross = pjIncome.plus(pfIncome).plus(dependentIncome).plus(variableIncome).plus(foreignIncome)
+
+    // Retirement exemption for taxpayers >= 65 years old
+    // Per RFB rules, retirement/pension income from official sources (previdência oficial)
+    // is exempt up to RETIREMENT_EXEMPT_MONTHLY per month, applied as annual total.
+    if (state.taxpayer.isOver65) {
+        const annualExemption = rules.RETIREMENT_EXEMPT_MONTHLY.times(12)
+        gross = Decimal.max(ZERO, gross.minus(annualExemption))
+    }
+
+    return gross
 }
 
 // ─────────────────────────────────────────────────────────────

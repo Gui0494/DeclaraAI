@@ -17,14 +17,16 @@ export function DeclarationPage() {
         async function loadDecl() {
             try {
                 setLoading(true)
-                // Ensure backend returns the `data` payload mapped for DeclarationState
+                // Backend returns { declaration: { id, data, version, ... } }
                 const response = await AuthService.request(`/declarations/${id}`)
+                const declaration = response.declaration ?? response
 
                 // If data is empty string or null, use empty defaults. This requires hydration
-                const rawData = typeof response.data === 'string' ? JSON.parse(response.data) : response.data
+                const rawData = typeof declaration.data === 'string' ? JSON.parse(declaration.data) : declaration.data
+                const version = declaration.version ?? 1
                 const state = rawData || {
-                    taxYear: response.taxYear,
-                    status: response.status,
+                    taxYear: declaration.taxYear,
+                    status: declaration.status,
                     taxpayer: {},
                     dependents: [],
                     incomePJ: [],
@@ -36,7 +38,7 @@ export function DeclarationPage() {
                     debts: []
                 }
 
-                setActiveDeclaration(id as string, state)
+                setActiveDeclaration(id as string, state, version)
             } catch (err: any) {
                 toast.error('Erro ao carregar declaração.')
                 navigate('/dashboard')

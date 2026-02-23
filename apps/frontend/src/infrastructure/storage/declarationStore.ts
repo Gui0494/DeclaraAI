@@ -12,9 +12,10 @@ type DeclarationStore = {
     isLoading: boolean
     isSaving: boolean
     lastSaved: Date | null
+    version: number
 
     // Actions
-    setActiveDeclaration: (id: string, state: DeclarationState) => void
+    setActiveDeclaration: (id: string, state: DeclarationState, version?: number) => void
     updateSection: (section: keyof DeclarationState, data: any) => void
     recalculate: () => void
     saveDraft: () => Promise<void>
@@ -42,10 +43,17 @@ export const useDeclarationStore = create<DeclarationStore>((set, get) => {
 
             // Sync to backend Server (Optimistic)
             try {
-                await AuthService.request(`/declarations/${declarationId}`, {
+                const response = await AuthService.request(`/declarations/${declarationId}`, {
                     method: 'PUT',
-                    body: JSON.stringify(activeDeclaration) // Assuming backend accepts partial state mappings
+                    body: JSON.stringify({
+                        data: JSON.stringify(activeDeclaration),
+                        version: get().version,
+                    })
                 })
+                // Update version from backend response after successful save
+                if (response?.declaration?.version) {
+                    set({ version: response.declaration.version })
+                }
                 // Mark synced if successful
                 await DraftRepository.markAsSynced(declarationId)
             } catch (err) {
@@ -67,9 +75,10 @@ export const useDeclarationStore = create<DeclarationStore>((set, get) => {
         isLoading: false,
         isSaving: false,
         lastSaved: null,
+        version: 1,
 
-        setActiveDeclaration: (id: string, state: DeclarationState) => {
-            set({ declarationId: id, activeDeclaration: state })
+        setActiveDeclaration: (id: string, state: DeclarationState, version?: number) => {
+            set({ declarationId: id, activeDeclaration: state, version: version ?? 1 })
             get().recalculate()
         },
 

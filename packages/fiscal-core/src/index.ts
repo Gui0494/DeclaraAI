@@ -38,6 +38,10 @@ export {
     runFullPipeline,
 } from './fiscalEngine/pipeline.js'
 
+// Pipeline result type alias
+import type { runFullPipeline as _runFullPipeline } from './fiscalEngine/pipeline.js'
+export type PipelineResult = ReturnType<typeof _runFullPipeline>
+
 // Validators
 export { validateCPF, formatCPF, maskCPF } from './validators/cpfValidator.js'
 export { validateCNPJ, formatCNPJ } from './validators/cnpjValidator.js'

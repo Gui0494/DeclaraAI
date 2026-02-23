@@ -3,6 +3,7 @@ import { useDeclarationStore } from '../../infrastructure/storage/declarationSto
 import { cn } from '../../lib/utils'
 import { Save, AlertTriangle } from 'lucide-react'
 import type { FinalResult } from 'fiscal-core'
+import { buildRiskContext, analyzeRisk } from 'fiscal-core'
 
 export function ResultPanel() {
     const { activeDeclaration, taxResult, isSaving, lastSaved } = useDeclarationStore()
@@ -15,11 +16,20 @@ export function ResultPanel() {
         )
     }
 
-    const { optimalModel, simplifiedResult, completeResult, risk } = taxResult
+    const { optimalModel, simplifiedResult, completeResult, grossIncome, totalDeductions, withheldTax } = taxResult
 
-    // Decide which object to show based on the optimal choice
-    // Ensure type narrowing handles the potential differences if 'type' differs, but FinalResult properties are robust
-    const chosenResult = optimalModel === 'SIMPLIFIED' ? simplifiedResult : completeResult
+    // Derive risk analysis from the risk engine
+    const riskContext = buildRiskContext(activeDeclaration!, grossIncome, withheldTax)
+    const riskAnalysis = analyzeRisk(activeDeclaration!, riskContext)
+    const risk = {
+        level: riskAnalysis.totalScore <= 30 ? 'BAIXO' as const
+             : riskAnalysis.totalScore <= 80 ? 'MEDIO' as const
+             : 'ALTO' as const,
+        flags: riskAnalysis.flags,
+    }
+
+    // Fix: optimalModel returns lowercase 'complete' | 'simplified'
+    const chosenResult = optimalModel === 'simplified' ? simplifiedResult : completeResult
 
     const formatBRL = (val: any) => {
         if (!val) return 'R$ 0,00'
@@ -44,7 +54,7 @@ export function ResultPanel() {
             {/* Main Result Tile */}
             <div className="p-6 border-b border-slate-700">
                 <h3 className="text-slate-300 text-sm font-semibold uppercase tracking-wider mb-2">
-                    Opção {optimalModel === 'SIMPLIFIED' ? 'Simplificada' : 'Completa'}
+                    Opção {optimalModel === 'simplified' ? 'Simplificada' : 'Completa'}
                 </h3>
 
                 <div className="space-y-1">
@@ -67,14 +77,14 @@ export function ResultPanel() {
                     <div className="space-y-3">
                         <ComparisonRow
                             label="Por Deduções Legais"
-                            result={completeResult as unknown as FinalResult}
-                            isBest={optimalModel === 'COMPLETE'}
+                            result={completeResult}
+                            isBest={optimalModel === 'complete'}
                             fmt={formatBRL}
                         />
                         <ComparisonRow
                             label="Por Desconto Simplificado"
-                            result={simplifiedResult as unknown as FinalResult}
-                            isBest={optimalModel === 'SIMPLIFIED'}
+                            result={simplifiedResult}
+                            isBest={optimalModel === 'simplified'}
                             fmt={formatBRL}
                         />
                     </div>
@@ -83,15 +93,15 @@ export function ResultPanel() {
                 <div className="pt-4 border-t border-slate-700 space-y-2 text-sm text-slate-300">
                     <div className="flex justify-between">
                         <span>Rendimentos Tributáveis</span>
-                        <span className="font-mono">{formatBRL(taxResult.steps.step1_gross)}</span>
+                        <span className="font-mono">{formatBRL(grossIncome)}</span>
                     </div>
                     <div className="flex justify-between text-slate-400">
                         <span>Deduções</span>
-                        <span className="font-mono">-{formatBRL(taxResult.steps.step2_deductions)}</span>
+                        <span className="font-mono">-{formatBRL(totalDeductions)}</span>
                     </div>
                     <div className="flex justify-between text-slate-400">
                         <span>Imposto Retido (IRRF)</span>
-                        <span className="font-mono">{formatBRL(taxResult.steps.step6_withheld)}</span>
+                        <span className="font-mono">{formatBRL(withheldTax)}</span>
                     </div>
                 </div>
             </div>
