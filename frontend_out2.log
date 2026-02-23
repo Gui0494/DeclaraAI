@@ -1,0 +1,1630 @@
+
+> irpf-pro@4.0.0 dev:frontend
+> npm run dev -w apps/frontend
+
+
+> frontend@0.0.0 dev
+> vite
+
+Port 5173 is in use, trying another one...
+
+  [32m[1mVITE[22m v7.3.1[39m  [2mready in [0m[1m762[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5174[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m19:15:43[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: [postcss] Cannot find module 'tailwindcss-animate'
+Require stack:
+- C:\Users\User\Desktop\irpf-main\irpf-main\apps\frontend\tailwind.config.js
+  Plugin: [35mvite:css[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/index.css[39m:undefined:NaN
+[2m19:15:44[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-router-dom" from "src/AppRouter.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/AppRouter.tsx[39m:2:62
+[33m  1  |  import { jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { createBrowserRouter, RouterProvider, Navigate } from "react-router-dom";
+     |                                                                 ^
+  4  |  import { AuthProvider } from "./infrastructure/auth/AuthContext";
+  5  |  import App from "./App";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:15:44[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/AppRouter.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/AppRouter.tsx[39m:2:62
+[33m  1  |  import { jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { createBrowserRouter, RouterProvider, Navigate } from "react-router-dom";
+     |                                                                 ^
+  4  |  import { AuthProvider } from "./infrastructure/auth/AuthContext";
+  5  |  import App from "./App";[39m
+[2m19:15:44[22m [31m[1m[vite][22m[39m [31mInternal server error: [postcss] Cannot find module 'tailwindcss-animate'
+Require stack:
+- C:\Users\User\Desktop\irpf-main\irpf-main\apps\frontend\tailwind.config.js[39m
+  Plugin: [35mvite:css[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/index.css[39m:undefined:NaN
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15)
+      at require.resolve (node:internal/modules/helpers:163:19)
+      at _resolve (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:246378)
+      at jiti (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:249092)
+      at C:\Users\User\Desktop\irpf-main\irpf-main\apps\frontend\tailwind.config.js:52:15
+      at evalModule (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:251913)
+      at jiti (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:249841)
+      at C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\load-config.js:53:30
+      at loadConfig (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\load-config.js:55:6)
+      at getTailwindConfig (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\setupTrackingContext.js:74:116)
+      at C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\setupTrackingContext.js:103:92
+      at C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\processTailwindFeatures.js:46:11
+      at plugins (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\plugin.js:38:69)
+      at LazyResult.runOnRoot (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:361:16)
+      at LazyResult.runAsync (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:290:26)
+      at LazyResult.async (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:192:30)
+      at LazyResult.then (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:436:17)
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/App.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/App.tsx[39m:2:23
+[33m  1  |  import { Fragment, jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { Outlet } from "react-router-dom";
+     |                          ^
+  4  |  import { Toaster } from "sonner";
+  5  |  export default function App() {[39m
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha03RendimentosPJ.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha03RendimentosPJ.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { incomePJSchema } from "fiscal-core";[39m
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha09Deducoes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha09Deducoes.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { deductionSchema } from "fiscal-core";[39m
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/pages/declaration/DeclarationPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/declaration/DeclarationPage.tsx[39m:2:47
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useEffect, useState } from "react";
+  4  |  import { Outlet, useParams, useNavigate } from "react-router-dom";
+     |                                                  ^
+  5  |  import { useDeclarationStore } from "../../infrastructure/storage/declarationStore";
+  6  |  import { AuthService } from "../../infrastructure/auth/authService";[39m
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha02Dependentes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha02Dependentes.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { dependentSchema } from "fiscal-core";[39m
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/layout/AuthLayout.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/AuthLayout.tsx[39m:2:29
+[33m  1  |  import { jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { Outlet, Link } from "react-router-dom";
+     |                                ^
+  4  |  export function AuthLayout() {
+  5  |    return /* @__PURE__ */ jsxDEV("div", { className: "min-h-screen grid grid-cols-1 lg:grid-cols-2 bg-slate-50 dark:bg...[39m
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha01Identificacao.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha01Identificacao.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { taxpayerSchema } from "fiscal-core";[39m
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/RegisterPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/RegisterPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/LoginPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/LoginPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:15:45[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/layout/AppLayout.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/AppLayout.tsx[39m:2:23
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { Outlet } from "react-router-dom";
+     |                          ^
+  5  |  import { useAuth } from "../../infrastructure/auth/AuthContext";
+  6  |  export function AppLayout() {[39m
+[2m19:15:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:15:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:15:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:15:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:15:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:15:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:15:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:15:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:15:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/declaration/StepperNav.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/StepperNav.tsx[39m:2:24
+[33m  1  |  import { Fragment, jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { NavLink } from "react-router-dom";
+     |                           ^
+  4  |  import { cn } from "../../lib/utils";
+  5  |  import { CheckCircle2, ChevronRight } from "lucide-react";[39m
+[2m19:15:46[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "dexie" from "src/infrastructure/storage/db.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/db.ts[39m:1:40
+[33m  1  |  import Dexie, {} from "dexie";
+     |                         ^
+  2  |  import { DeclarationState } from "fiscal-core";
+  3  |  const db = new Dexie("IrpfProDatabase");[39m
+[2m19:16:14[22m [31m[1m[vite][22m[39m [31mInternal server error: [postcss] Cannot find module 'tailwindcss-animate'
+Require stack:
+- C:\Users\User\Desktop\irpf-main\irpf-main\apps\frontend\tailwind.config.js[39m
+  Plugin: [35mvite:css[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/index.css[39m:undefined:NaN
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15)
+      at require.resolve (node:internal/modules/helpers:163:19)
+      at _resolve (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:246378)
+      at jiti (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:249092)
+      at C:\Users\User\Desktop\irpf-main\irpf-main\apps\frontend\tailwind.config.js:52:15
+      at evalModule (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:251913)
+      at jiti (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:249841)
+      at C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\load-config.js:53:30
+      at loadConfig (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\load-config.js:55:6)
+      at getTailwindConfig (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\setupTrackingContext.js:74:116)
+      at C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\setupTrackingContext.js:103:92
+      at C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\processTailwindFeatures.js:46:11
+      at plugins (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\plugin.js:38:69)
+      at LazyResult.runOnRoot (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:361:16)
+      at LazyResult.runAsync (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:290:26)
+      at LazyResult.async (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:192:30)
+      at LazyResult.then (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:436:17)
+[2m19:16:14[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-router-dom" from "src/AppRouter.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/AppRouter.tsx[39m:2:62
+[33m  1  |  import { jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { createBrowserRouter, RouterProvider, Navigate } from "react-router-dom";
+     |                                                                 ^
+  4  |  import { AuthProvider } from "./infrastructure/auth/AuthContext";
+  5  |  import App from "./App";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/layout/AuthLayout.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/AuthLayout.tsx[39m:2:29
+[33m  1  |  import { jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { Outlet, Link } from "react-router-dom";
+     |                                ^
+  4  |  export function AuthLayout() {
+  5  |    return /* @__PURE__ */ jsxDEV("div", { className: "min-h-screen grid grid-cols-1 lg:grid-cols-2 bg-slate-50 dark:bg...[39m
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/layout/AppLayout.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/AppLayout.tsx[39m:2:23
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { Outlet } from "react-router-dom";
+     |                          ^
+  5  |  import { useAuth } from "../../infrastructure/auth/AuthContext";
+  6  |  export function AppLayout() {[39m
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/LoginPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/LoginPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/pages/declaration/DeclarationPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/declaration/DeclarationPage.tsx[39m:2:47
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useEffect, useState } from "react";
+  4  |  import { Outlet, useParams, useNavigate } from "react-router-dom";
+     |                                                  ^
+  5  |  import { useDeclarationStore } from "../../infrastructure/storage/declarationStore";
+  6  |  import { AuthService } from "../../infrastructure/auth/authService";[39m
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha01Identificacao.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha01Identificacao.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { taxpayerSchema } from "fiscal-core";[39m
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha02Dependentes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha02Dependentes.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { dependentSchema } from "fiscal-core";[39m
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha03RendimentosPJ.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha03RendimentosPJ.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { incomePJSchema } from "fiscal-core";[39m
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha09Deducoes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha09Deducoes.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { deductionSchema } from "fiscal-core";[39m
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/App.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/App.tsx[39m:2:23
+[33m  1  |  import { Fragment, jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { Outlet } from "react-router-dom";
+     |                          ^
+  4  |  import { Toaster } from "sonner";
+  5  |  export default function App() {[39m
+[2m19:16:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/RegisterPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/RegisterPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:16:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/declaration/StepperNav.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/StepperNav.tsx[39m:2:24
+[33m  1  |  import { Fragment, jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { NavLink } from "react-router-dom";
+     |                           ^
+  4  |  import { cn } from "../../lib/utils";
+  5  |  import { CheckCircle2, ChevronRight } from "lucide-react";[39m
+[2m19:16:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33mreact-dom/client, sonner, lucide-react, zod, lodash, clsx, tailwind-merge, decimal.js[32m[39m
+[2m19:16:32[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m19:16:48[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: [postcss] Cannot find module 'tailwindcss-animate'
+Require stack:
+- C:\Users\User\Desktop\irpf-main\irpf-main\apps\frontend\tailwind.config.js
+  Plugin: [35mvite:css[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/index.css[39m:undefined:NaN
+[2m19:16:48[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/AppRouter.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/AppRouter.tsx[39m:2:62
+[33m  1  |  import { jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { createBrowserRouter, RouterProvider, Navigate } from "react-router-dom";
+     |                                                                 ^
+  4  |  import { AuthProvider } from "./infrastructure/auth/AuthContext";
+  5  |  import App from "./App";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31mInternal server error: [postcss] Cannot find module 'tailwindcss-animate'
+Require stack:
+- C:\Users\User\Desktop\irpf-main\irpf-main\apps\frontend\tailwind.config.js[39m
+  Plugin: [35mvite:css[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/index.css[39m:undefined:NaN
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15)
+      at require.resolve (node:internal/modules/helpers:163:19)
+      at _resolve (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:246378)
+      at jiti (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:249092)
+      at C:\Users\User\Desktop\irpf-main\irpf-main\apps\frontend\tailwind.config.js:52:15
+      at evalModule (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:251913)
+      at jiti (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\jiti\dist\jiti.js:1:249841)
+      at C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\load-config.js:53:30
+      at loadConfig (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\load-config.js:55:6)
+      at getTailwindConfig (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\setupTrackingContext.js:74:116)
+      at C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\lib\setupTrackingContext.js:103:92
+      at C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\processTailwindFeatures.js:46:11
+      at plugins (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\tailwindcss\lib\plugin.js:38:69)
+      at LazyResult.runOnRoot (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:361:16)
+      at LazyResult.runAsync (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:290:26)
+      at LazyResult.async (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:192:30)
+      at LazyResult.then (C:\Users\User\Desktop\irpf-main\irpf-main\node_modules\postcss\lib\lazy-result.js:436:17)
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/layout/AppLayout.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/AppLayout.tsx[39m:2:23
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { Outlet } from "react-router-dom";
+     |                          ^
+  5  |  import { useAuth } from "../../infrastructure/auth/AuthContext";
+  6  |  export function AppLayout() {[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/LoginPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/LoginPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/layout/AuthLayout.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/AuthLayout.tsx[39m:2:29
+[33m  1  |  import { jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { Outlet, Link } from "react-router-dom";
+     |                                ^
+  4  |  export function AuthLayout() {
+  5  |    return /* @__PURE__ */ jsxDEV("div", { className: "min-h-screen grid grid-cols-1 lg:grid-cols-2 bg-slate-50 dark:bg...[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha01Identificacao.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha01Identificacao.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { taxpayerSchema } from "fiscal-core";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/layout/AuthLayout.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/AuthLayout.tsx[39m:2:29
+[33m  1  |  import { jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { Outlet, Link } from "react-router-dom";
+     |                                ^
+  4  |  export function AuthLayout() {
+  5  |    return /* @__PURE__ */ jsxDEV("div", { className: "min-h-screen grid grid-cols-1 lg:grid-cols-2 bg-slate-50 dark:bg...[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-router-dom" from "src/AppRouter.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/AppRouter.tsx[39m:2:62
+[33m  1  |  import { jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { createBrowserRouter, RouterProvider, Navigate } from "react-router-dom";
+     |                                                                 ^
+  4  |  import { AuthProvider } from "./infrastructure/auth/AuthContext";
+  5  |  import App from "./App";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha01Identificacao.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha01Identificacao.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { taxpayerSchema } from "fiscal-core";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha03RendimentosPJ.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha03RendimentosPJ.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { incomePJSchema } from "fiscal-core";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/RegisterPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/RegisterPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/App.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/App.tsx[39m:2:23
+[33m  1  |  import { Fragment, jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { Outlet } from "react-router-dom";
+     |                          ^
+  4  |  import { Toaster } from "sonner";
+  5  |  export default function App() {[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha03RendimentosPJ.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha03RendimentosPJ.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { incomePJSchema } from "fiscal-core";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/RegisterPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/RegisterPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/App.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/App.tsx[39m:2:23
+[33m  1  |  import { Fragment, jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { Outlet } from "react-router-dom";
+     |                          ^
+  4  |  import { Toaster } from "sonner";
+  5  |  export default function App() {[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/pages/declaration/DeclarationPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/declaration/DeclarationPage.tsx[39m:2:47
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useEffect, useState } from "react";
+  4  |  import { Outlet, useParams, useNavigate } from "react-router-dom";
+     |                                                  ^
+  5  |  import { useDeclarationStore } from "../../infrastructure/storage/declarationStore";
+  6  |  import { AuthService } from "../../infrastructure/auth/authService";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/pages/declaration/DeclarationPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/declaration/DeclarationPage.tsx[39m:2:47
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useEffect, useState } from "react";
+  4  |  import { Outlet, useParams, useNavigate } from "react-router-dom";
+     |                                                  ^
+  5  |  import { useDeclarationStore } from "../../infrastructure/storage/declarationStore";
+  6  |  import { AuthService } from "../../infrastructure/auth/authService";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha09Deducoes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha09Deducoes.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { deductionSchema } from "fiscal-core";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha09Deducoes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha09Deducoes.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { deductionSchema } from "fiscal-core";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha02Dependentes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha02Dependentes.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { dependentSchema } from "fiscal-core";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha02Dependentes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha02Dependentes.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { dependentSchema } from "fiscal-core";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/layout/AppLayout.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/AppLayout.tsx[39m:2:23
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { Outlet } from "react-router-dom";
+     |                          ^
+  5  |  import { useAuth } from "../../infrastructure/auth/AuthContext";
+  6  |  export function AppLayout() {[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-router-dom" from "src/components/declaration/StepperNav.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/StepperNav.tsx[39m:2:24
+[33m  1  |  import { Fragment, jsxDEV } from "react/jsx-dev-runtime";
+  2  |  import React from "react";
+  3  |  import { NavLink } from "react-router-dom";
+     |                           ^
+  4  |  import { cn } from "../../lib/utils";
+  5  |  import { CheckCircle2, ChevronRight } from "lucide-react";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/LoginPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/LoginPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:16:49[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "dexie" from "src/infrastructure/storage/db.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/db.ts[39m:1:40
+[33m  1  |  import Dexie, {} from "dexie";
+     |                         ^
+  2  |  import { DeclarationState } from "fiscal-core";
+  3  |  const db = new Dexie("IrpfProDatabase");[39m
+[2m19:21:03[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:21:03[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+[2m19:21:03[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha01Identificacao.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha01Identificacao.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { taxpayerSchema } from "fiscal-core";[39m
+[2m19:21:03[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/pages/auth/LoginPage.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/LoginPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:21:03[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha03RendimentosPJ.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha03RendimentosPJ.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { incomePJSchema } from "fiscal-core";[39m
+[2m19:21:03[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/LoginPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/LoginPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:21:03[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha02Dependentes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha02Dependentes.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { dependentSchema } from "fiscal-core";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/pages/auth/RegisterPage.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/RegisterPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha09Deducoes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha09Deducoes.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { deductionSchema } from "fiscal-core";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/RegisterPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/RegisterPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha03RendimentosPJ.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha03RendimentosPJ.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { incomePJSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha02Dependentes.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha02Dependentes.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { dependentSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha01Identificacao.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha01Identificacao.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { taxpayerSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha09Deducoes.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha09Deducoes.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { deductionSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:04[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33mreact-router-dom[32m[39m
+[2m19:21:13[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha09Deducoes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha09Deducoes.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { deductionSchema } from "fiscal-core";[39m
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha03RendimentosPJ.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha03RendimentosPJ.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { incomePJSchema } from "fiscal-core";[39m
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha02Dependentes.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha02Dependentes.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { dependentSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/pages/auth/LoginPage.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/LoginPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha02Dependentes.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha02Dependentes.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { dependentSchema } from "fiscal-core";[39m
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/LoginPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/LoginPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha01Identificacao.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha01Identificacao.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { taxpayerSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha01Identificacao.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha01Identificacao.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { taxpayerSchema } from "fiscal-core";[39m
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/pages/auth/RegisterPage.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/RegisterPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:21:16[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "react-hook-form" from "src/pages/auth/RegisterPage.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/RegisterPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+[2m19:21:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "dexie" from "src/infrastructure/storage/db.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/db.ts[39m:1:40
+[33m  1  |  import Dexie, {} from "dexie";
+     |                         ^
+  2  |  import { DeclarationState } from "fiscal-core";
+  3  |  const db = new Dexie("IrpfProDatabase");[39m
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/pages/auth/RegisterPage.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/RegisterPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/pages/auth/LoginPage.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/LoginPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha02Dependentes.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha02Dependentes.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { dependentSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha01Identificacao.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha01Identificacao.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { taxpayerSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha03RendimentosPJ.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha03RendimentosPJ.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { incomePJSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha09Deducoes.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha09Deducoes.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { deductionSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:21:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/pages/auth/RegisterPage.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/RegisterPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/pages/auth/LoginPage.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/pages/auth/LoginPage.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React, { useState } from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { z } from "zod";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha02Dependentes.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha02Dependentes.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { dependentSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha01Identificacao.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha01Identificacao.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { taxpayerSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha03RendimentosPJ.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha03RendimentosPJ.tsx[39m:2:39
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useFieldArray, useForm } from "react-hook-form";
+     |                                          ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { incomePJSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "react-hook-form" from "src/components/declaration/Ficha09Deducoes.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/declaration/Ficha09Deducoes.tsx[39m:2:24
+[33m  2  |  var _s = $RefreshSig$();
+  3  |  import React from "react";
+  4  |  import { useForm } from "react-hook-form";
+     |                           ^
+  5  |  import { zodResolver } from "@hookform/resolvers/zod";
+  6  |  import { deductionSchema } from "fiscal-core";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+[2m19:22:17[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "zustand" from "src/infrastructure/storage/declarationStore.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/declarationStore.ts[39m:1:23
+[33m  1  |  import { create } from "zustand";
+     |                          ^
+  2  |  import { DeclarationState, runFullPipeline, TAX_RULES_2024 } from "fiscal-core";
+  3  |  import { debounce } from "lodash";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+[2m19:24:19[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../infrastructure/auth/AuthContext" from "src/components/layout/ProtectedRoute.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/components/layout/ProtectedRoute.tsx[39m:3:24
+[33m  3  |  import React from "react";
+  4  |  import { Navigate, useLocation, Outlet } from "react-router-dom";
+  5  |  import { useAuth } from "../infrastructure/auth/AuthContext";
+     |                           ^
+  6  |  export function ProtectedRoute({ allowedRoles }) {
+  7  |    _s();[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:24:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33mreact-hook-form, @hookform/resolvers/zod, zustand[32m[39m
+[2m19:24:41[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m19:27:08[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/AppRouter.tsx, /src/index.css[22m
+[2m19:30:42[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "dexie" from "src/infrastructure/storage/db.ts". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/db.ts[39m:1:40
+[33m  1  |  import Dexie, {} from "dexie";
+     |                         ^
+  2  |  import { DeclarationState } from "fiscal-core";
+  3  |  const db = new Dexie("IrpfProDatabase");[39m
+[2m19:30:42[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "dexie" from "src/infrastructure/storage/db.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/src/infrastructure/storage/db.ts[39m:1:40
+[33m  1  |  import Dexie, {} from "dexie";
+     |                         ^
+  2  |  import { DeclarationState } from "fiscal-core";
+  3  |  const db = new Dexie("IrpfProDatabase");[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28999:43)
+      at TransformPluginContext.error (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28996:14)
+      at normalizeUrl (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27119:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+      at async file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27177:32
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:27145:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:28797:14)
+      at async loadAndTransform (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:22670:26)
+      at async viteTransformMiddleware (file:///C:/Users/User/Desktop/irpf-main/irpf-main/apps/frontend/node_modules/vite/dist/node/chunks/config.js:24542:20)
+[2m19:32:57[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ new dependencies optimized: [33mdexie[32m[39m
+[2m19:32:57[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m19:45:43[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m19:46:02[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/auth/LoginPage.tsx, /src/index.css[22m
+[2m19:46:04[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/auth/LoginPage.tsx, /src/index.css[22m

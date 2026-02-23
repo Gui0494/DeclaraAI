@@ -1,0 +1,9 @@
+
+> irpf-pro@4.0.0 dev:frontend
+> npm run dev -w apps/frontend
+
+
+> frontend@0.0.0 dev
+> vite
+
+Deseja finalizar o arquivo em lotes (S/N)? Deseja finalizar o arquivo em lotes (S/N)? 
